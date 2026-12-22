@@ -7,20 +7,16 @@
 
 - 🌱 I’m currently learning **C**
 
-- 📫 How to reach me **eluce112311@protonmail.com**
+- 📫 How to reach me: **eluce112311@protonmail.com**
 
-- ⚡ Fun fact **I got my first computer when I was 13 and learned fully how to use Linux when I was 14.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+- ⚡ Fun fact: **I got my first computer when I was 13 and learned fully how to use Linux when I was 14.**
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=xen1123&show_icons=true&locale=en&layout=compact" alt="xen1123" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=xen1123&show_icons=true&locale=en" alt="xen1123" /></p>
+<p>&nbsp;<img align="left" src="https://github-readme-stats.vercel.app/api?username=xen1123&show_icons=true&locale=en" alt="xen1123" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=xen1123&" alt="xen1123" /></p>
+<p><img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=xen1123&" alt="xen1123" /></p>
 
