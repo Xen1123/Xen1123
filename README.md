@@ -39,7 +39,7 @@ I got my first computer at 13 and began seriously learning Linux at 14. Since th
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=xen1123&show_icons=true&locale=en&layout=compact" alt="xen1123" /></p>
 
-#<p>&nbsp;<img align="left" src="https://github-readme-stats.vercel.app/api?username=xen1123&show_icons=true&locale=en" alt="xen1123" /></p>
+
 
 <p><img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=xen1123&" alt="xen1123" /></p>
 
